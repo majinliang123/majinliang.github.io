@@ -13,3 +13,6 @@ https://youtu.be/uMFnqgYlQzg?si=44qHiqx4s3VgZEaX
 - https://github.com/dqzboy/Redmi-AX6000
 - https://github.com/kjfx/AX6000
 - 注意小米和红米不一样
+
+### 添加自定义规则
+/data/ShellCrash/yamls/rules.yaml
